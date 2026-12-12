@@ -1,0 +1,15 @@
+name: AliveOrDead
+version: '0.0.1'
+main: dev.aliveordie.AliveOrDeadPlugin
+description: A timed ALIVE or DEAD reaction game for Paper and Purpur servers.
+api-version: '26.3'
+commands:
+  aliveordie:
+    description: Manage the AliveOrDead game.
+    usage: /aliveordie <start|stop|status>
+    aliases: [aod]
+    permission: aliveordie.admin
+permissions:
+  aliveordie.admin:
+    description: Allows starting, stopping, and checking the game.
+    default: op

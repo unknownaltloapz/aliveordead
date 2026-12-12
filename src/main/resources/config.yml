@@ -1,0 +1,18 @@
+config-version: 4
+
+# Start the game automatically when the server loads the plugin.
+auto-start: true
+
+# A new delay is randomly selected after each round.
+round-interval-min-seconds: 20
+round-interval-max-seconds: 120
+
+# Warning and countdown before the command is revealed.
+# Player actions during this warning are ignored and never cause damage.
+warning-time-seconds: 3
+
+# Time players have to follow the command after [GO].
+reaction-time-seconds: 2
+
+# Damage applied for a wrong move, no response, or leaving during an active round.
+wrong-move-damage: 10.0
